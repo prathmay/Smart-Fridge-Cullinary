@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Culinary AI Assistant",
+  "description": "Snap a photo of your fridge, and this smart culinary assistant will identify ingredients and suggest delicious recipes tailored to your dietary needs. Features step-by-step cooking instructions with read-aloud functionality and a handy shopping list for missing items.",
+  "requestFramePermissions": []
+}
